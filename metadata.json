@@ -1,0 +1,6 @@
+{
+  "name": "RailPulse Crowd Monitor",
+  "description": "ESP32-based railway station crowd density monitoring dashboard, threshold calibration console, and embedded hardware engineering suite.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
